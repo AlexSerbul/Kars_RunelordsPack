@@ -1,6 +1,8 @@
 # Revenge of Runelords
 
-Private campaign module for Foundry VTT 14. Contains Sorshen and Ser Andren, a dhampir knight. Sorshen and Pathfinder belong to Paizo Inc. This is an unofficial fan creation.
+Campaign module for Foundry VTT 14. Contains Sorshen and Ser Andren, a dhampir knight. Sorshen and Pathfinder belong to Paizo Inc. This is an unofficial fan creation.
+
+In Foundry Setup, open Add-on Modules, choose Install Module and paste the [manifest URL](https://github.com/AlexSerbul/Kars_RunelordsPack/releases/latest/download/module.json). Enable Kars 3D Support 0.4.44 or later and Revenge of Runelords. To switch helmets, use Ser Andren as the base model, then add a Dropdown rule under Token Appearance → Dynamic models for the helmeted version. Choose it on the Actions tab and use Automatic to return to the base when no other rule applies.
 
 For a GitHub source archive, rename the extracted folder to `kars-revenge-of-runelords` and place it in the Foundry user data modules directory.
 
@@ -22,4 +24,5 @@ For the packaged build, extract the ZIP into the Foundry user data modules direc
 - The transparency is embedded in the GLB. Leave the texture override blank.
 - The miniature has a fixed pose and no plinth. Kars supplies the base and model placement controls.
 
-The local package has no online update channel. No dependency on the public Asset Pack.
+The pack works independently of the Kars Asset Pack.
+
