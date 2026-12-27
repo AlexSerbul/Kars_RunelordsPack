@@ -1,8 +1,8 @@
 {
   "id": "kars-revenge-of-runelords",
   "title": "Revenge of Runelords",
-  "description": "Campaign miniatures for Kars 3D Support, including Sorshen and Ser Andren with and without his helmet.",
-  "version": "0.2.15",
+  "description": "Campaign miniatures for Kars 3D Support, including Lady Ashley, Sorshen and Ser Andren with and without her helmet.",
+  "version": "0.2.16",
   "compatibility": {
     "minimum": "14",
     "maximum": "14",
@@ -18,7 +18,7 @@
   ],
   "url": "https://github.com/AlexSerbul/Kars_RunelordsPack",
   "manifest": "https://github.com/AlexSerbul/Kars_RunelordsPack/releases/latest/download/module.json",
-  "download": "https://github.com/AlexSerbul/Kars_RunelordsPack/releases/download/v0.2.15/kars-revenge-of-runelords.zip",
+  "download": "https://github.com/AlexSerbul/Kars_RunelordsPack/releases/download/v0.2.16/kars-revenge-of-runelords.zip",
   "relationships": {
     "requires": [
       {
