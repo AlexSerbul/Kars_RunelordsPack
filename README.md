@@ -1,0 +1,25 @@
+# Revenge of Runelords
+
+Private campaign module for Foundry VTT 14. Contains Sorshen and Ser Andren, a dhampir knight. Sorshen and Pathfinder belong to Paizo Inc. This is an unofficial fan creation.
+
+For a GitHub source archive, rename the extracted folder to `kars-revenge-of-runelords` and place it in the Foundry user data modules directory.
+
+For the packaged build, extract the ZIP into the Foundry user data modules directory. The manifest should be at Data/modules/kars-revenge-of-runelords/module.json. Enable Revenge of Runelords and Kars 3D Support in the world. In token Appearance select the model file below.
+
+## Ser Andren
+- Model path — modules/kars-revenge-of-runelords/Players/SerAndren.glb
+- Asset key — kars-revenge-of-runelords:ser-andren
+- Static stance with sheathed sword and embedded paint. Leave the texture override blank.
+
+## Ser Andren — Icy Plume
+- Model path — modules/kars-revenge-of-runelords/Players/SerAndrenHelmed.glb
+- Asset key — kars-revenge-of-runelords:ser-andren-helmed
+- Static helmeted variant with a swept plume, nape guard and embedded paint. Leave the texture override blank.
+
+## Sorshen
+- Model path — modules/kars-revenge-of-runelords/Unique/Sorshen.glb
+- Asset key — kars-revenge-of-runelords:sorshen
+- The transparency is embedded in the GLB. Leave the texture override blank.
+- The miniature has a fixed pose and no plinth. Kars supplies the base and model placement controls.
+
+The local package has no online update channel. No dependency on the public Asset Pack.

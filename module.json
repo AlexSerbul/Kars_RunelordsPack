@@ -1,0 +1,9 @@
+{
+  "id": "kars-revenge-of-runelords",
+  "title": "Revenge of Runelords",
+  "description": "Private campaign miniatures for use with Kars 3D Support. Includes Sorshen and both versions of Ser Andren.",
+  "version": "0.2.14",
+  "compatibility": {"minimum":"14","maximum":"14"},
+  "authors": [{"name":"Kars"}],
+  "esmodules": ["assets.mjs"]
+}
